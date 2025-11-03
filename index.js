@@ -1,5 +1,3 @@
-console.log("Hello world");
-
 const http = require("http"); // node.js의 http 모듈
 const fs = require("fs"); // 파일시스템 모듈
 const path = require("path"); // 경로처리를 위한 모듈
